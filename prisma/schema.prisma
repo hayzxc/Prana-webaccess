@@ -125,16 +125,6 @@ model GasReading {
   @@map("gas_readings")
 }
 
-model GeneratedCertificate {
-  id                String   @id @default(cuid())
-  createdAt         DateTime @default(now())
-  fileUrl           String
-  fileName          String
-  formData          Json
-  certificateNumber String
-  clientName        String
-}
-
 model ConsultationRequest {
   id            String                  @id @default(cuid())
   customerName  String
