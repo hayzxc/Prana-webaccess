@@ -71,7 +71,6 @@ import {
   createShipper,
 } from "@/lib/api-client";
 import { ProgressStatus } from "@/generated/prisma";
-import GenerateCertificatePage from "./generate-certificate-page";
 import { AdminChat } from "@/components/admin/admin-chat";
 
 export default function AdminDashboard() {
@@ -619,9 +618,6 @@ export default function AdminDashboard() {
             </TabsTrigger>
             <TabsTrigger value="recordsheets" className="text-prana-navy shrink-0 min-w-[140px] text-center">
               Record Sheet
-            </TabsTrigger>
-            <TabsTrigger value="generate-certificate" className="text-prana-navy shrink-0 min-w-[140px] text-center">
-              Generate Certificate
             </TabsTrigger>
             <TabsTrigger value="consultation-requests" className="text-prana-navy shrink-0 min-w-[140px] text-center">
               Request Konsultasi
@@ -1362,10 +1358,6 @@ export default function AdminDashboard() {
             />
           </TabsContent>
 
-
-          <TabsContent value="generate-certificate">
-            <GenerateCertificatePage />
-          </TabsContent>
 
           <TabsContent value="consultation-requests" className="space-y-6">
             {/* Consultation Requests Management */}

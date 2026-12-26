@@ -11,7 +11,6 @@ A comprehensive web application for managing fumigation certificates, phytosanit
 ### Core Functionality
 - **🔐 Secure Authentication**: JWT-based authentication with `httpOnly` cookies and session management.
 - **busts Role-Based Access Control (RBAC)**: Distinct permissions for **Admin** (system-wide access) and **User** (personal records).
-- **📄 Document Generation**: Automated Word document generation using `docxtemplater`.
 - **🗃️ Storage**: Supports local filesystem storage (dev) and configurable cloud storage.
 - **🔍 Auto-Suggestion**: Smart autocomplete for email addresses and other form fields.
 
@@ -126,7 +125,6 @@ prana-webaccess/
 ├── lib/                  # Utilities, Prisma client, Auth helpers
 ├── prisma/               # Database schema & migrations
 ├── public/               # Static assets & uploads
-│   └── certificate_template.docx
 └── types/                # TypeScript definitions
 
 ```
